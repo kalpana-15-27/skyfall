@@ -109,7 +109,7 @@
   }
   html,
   body {
-    background: var(--gradient-hero);
+    background: url('download (30).jpg.jpeg') center/cover no-repeat;
     background-attachment: fixed;
     color: var(--color-foreground);
     font-family: var(--font-sans);
