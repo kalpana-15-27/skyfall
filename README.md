@@ -1,3 +1,7 @@
+INTERNSHIP ID: CITS2908
+NAME : KALPANA MAMELLA 
+WEEKS : 8 
+PROJECT NAME : CHECK VIBE
 # 🎵 GrooveMind – AI Music Genre Prediction
 
 GrooveMind is a web-based Music Genre Prediction application that uses Machine Learning to classify audio tracks into different music genres. The application provides an intuitive interface where users can upload an audio file and receive the predicted genre instantly.
@@ -47,7 +51,7 @@ groove-mind/
 Clone the repository
 
 ```bash
-git clone https://github.com/jash420/groove-mind.git
+git clone https://github.com/M-Jash/groove-mind.git
 ```
 
 Move into the project directory
@@ -115,9 +119,9 @@ Add screenshots of the application here.
 
 ## 👩‍💻 Author
 
-**Jashwanth Madam**
+**Kalpana Mamella**
 
-GitHub: https://github.com/jash420
+GitHub: https://github.com/kalpana-15-27
 
 ---
 
